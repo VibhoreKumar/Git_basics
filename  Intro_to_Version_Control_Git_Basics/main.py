@@ -70,7 +70,7 @@ commnd->
 3. git add-> to add files to the staging area.
 4. git commit-> to commit changes to the local repository.
 
-5. git push-> to push changes to the remote repository on GitHub.
+5. git push -u orign main -> to push changes to the remote repository on GitHub for the 1st time to make pointer pointing towards to main branch.
 
 
 
